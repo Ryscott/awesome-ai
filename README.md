@@ -260,6 +260,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) - Large community-curated list of MCP servers by category. `OSS`
 - [MCP Registry](https://registry.modelcontextprotocol.io) - Official community registry and API for discovering published MCP servers. `OSS`
 - [GitHub MCP Registry](https://github.com/mcp) - GitHub's directory that centralizes MCP servers for discovery and integration. `Free`
+- [NodeWright MCP Registry](https://mcp.nodewright.com) - Hosted server and live status directory for the official MCP Registry, with endpoint reachability, latency, OAuth detection and one-click Cursor and VS Code installs. `OSS`
+  - Claude Code: `claude mcp add --transport http nodewright-mcp-registry https://mcp.nodewright.com/mcp`
 
 ### Browser & Web
 
